@@ -17,6 +17,8 @@
 | `/values-map/` | 価値観マップ（リベシティ向け公開要約版） | 2026-05-11 |
 | `/temoco/` | temoco サポートページ（`/temoco/en/` 英語版） | 2026-09-27 |
 | `/temoco/privacy/` | temoco プライバシーポリシー（`/temoco/en/privacy/` 英語版） | 2026-09-27 |
+| `/imakara/` | ハムニーズのゲーム『今から行っていい？』サポートページ（ハブには載せない） | 2026-12-29 |
+| `/imakara/privacy/` | 『今から行っていい？』プライバシーポリシー | 2026-12-29 |
 
 ## 構成
 
@@ -29,6 +31,7 @@ kotatsuinu-pages/
 │   ├── index.html      ← サポート（日本語）
 │   ├── privacy/index.html
 │   └── en/             ← 英語版（index.html / privacy/index.html）
+├── imakara/            ← ゲーム『今から行っていい？』のサポート・ポリシー（元＝Hamnies の docs/3d_pipeline/store_20261227/make_pages.py。ここを手で直さない）
 ├── _assets/
 │   └── styles.css      ← 共通スタイル
 ├── README.md
