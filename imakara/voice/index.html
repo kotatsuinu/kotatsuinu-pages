@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>『今から行っていい？』あなたの声を聞かせてください｜ハムニーズ</title>
+<meta name="description" content="iPhone のゲーム『今から行っていい？』の、短い質問。">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" sizes="32x32" href="/imakara/icon_32.png">
+<link rel="apple-touch-icon" href="/imakara/icon_180.png">
+<link rel="stylesheet" href="/_assets/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="site-header-inner">
+    <h1 class="site-title"><a href="/imakara/">今から行っていい？</a></h1>
+    <nav class="site-nav">
+      <a href="/imakara/">サポート</a>
+      <a href="/imakara/privacy/">プライバシー</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+    <h1>『今から行っていい？』<br>あなたの声を聞かせてください</h1>
+    <p class="lead">遊んでくれて、ありがとうございます。質問は3つ、1分ほどで終わります。いただいた声を見ながら、続きを考えます。</p>
+  </section>
+
+  <iframe id="form" src="https://docs.google.com/forms/d/e/1FAIpQLSeTND2V3PEhgJ9J_EWVB4bfbOaV8haqUxo-qO0kRdlkwwO2ig/viewform?embedded=true" title="『今から行っていい？』の質問" width="100%" height="1150" style="border:0">読み込んでいます…</iframe>
+  <script>
+    // 送ると、枠の中がお礼の短い画面に替わる。枠を縮めて、お礼が見える所まで戻す
+    (function () {
+      var form = document.getElementById("form"), loads = 0;
+      form.addEventListener("load", function () {
+        if (++loads < 2) return;
+        form.height = 360;
+        form.scrollIntoView({ block: "center" });
+      });
+    })();
+  </script>
+  <p>質問が出ないときは、<a href="https://docs.google.com/forms/d/e/1FAIpQLSeTND2V3PEhgJ9J_EWVB4bfbOaV8haqUxo-qO0kRdlkwwO2ig/viewform">こちらから開けます</a>。</p>
+
+  <p>名前やメールアドレスは聞きません。ひと言の欄にも、書かないでください。答えの扱いは<a href="/imakara/privacy/">プライバシーポリシー</a>のとおりです。</p>
+  <p>不具合の報告は、<a href="mailto:gamestudio.hamnies@gmail.com">gamestudio.hamnies@gmail.com</a> へお願いします。</p>
+</main>
+
+<footer class="site-footer">
+  © 2027 ハムニーズ
+</footer>
+
+</body>
+</html>
